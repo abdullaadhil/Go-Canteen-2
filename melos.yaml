@@ -1,0 +1,17 @@
+name: canteengo
+
+packages:
+  - "packages/**"
+
+scripts:
+  lint:
+    run: dart analyze .
+    description: Run Dart analyzer in all packages.
+  format:
+    run: dart format .
+    description: Format Dart code in all packages.
+  test:
+    run: flutter test
+    exec:
+      concurrency: 1
+    description: Run tests in all packages.

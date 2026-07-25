@@ -1,0 +1,7 @@
+name: canteengo_workspace
+description: A new Flutter monorepo workspace for CanteenGo.
+version: 1.0.0+1
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+dev_dependencies:
+  melos: ^8.2.0
